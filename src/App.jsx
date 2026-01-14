@@ -80,9 +80,17 @@ export default function App() {
         ))}
       </ul>
 
-      <footer>
-        Developed by <b>Pranav Khegade</b>
-      </footer>
+     <footer>
+  Developed by{" "}
+  <a
+    href="https://pranav-portfolio-theta.vercel.app/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <b>Pranav Khegade</b>
+  </a>
+</footer>
+
     </div>
   );
 }
